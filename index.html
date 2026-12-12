@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Traskz.AI — Luxury & Consumer Price Intelligence</title>
+  <meta name="description" content="Track luxury and everyday prices, spot fake sales, and find verified live markdowns.">
+  <link rel="canonical" href="https://traskz.ai/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink:#07080a; --surface:#101217; --line:rgba(255,255,255,.11); --mint:#66f5bd; --gold:#dfb763; --muted:#9da3ad; }
+    *{box-sizing:border-box} body{margin:0;background:var(--ink);color:#f7f8fa;font-family:Manrope,system-ui,sans-serif}
+    .noise{position:fixed;inset:0;pointer-events:none;opacity:.04;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+    .shell{max-width:1180px;margin:auto;padding:24px}
+    header{height:72px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .brand{font-weight:800;letter-spacing:-.04em;font-size:21px}.brand i{color:var(--mint);font-style:normal}
+    .live{display:flex;gap:8px;align-items:center;color:var(--mint);font:500 12px "DM Mono",monospace;text-transform:uppercase}
+    .dot{width:7px;height:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 18px var(--mint)}
+    .hero{display:grid;grid-template-columns:1.25fr .75fr;gap:22px;padding:42px 0}
+    .panel{border:1px solid var(--line);background:linear-gradient(145deg,rgba(255,255,255,.035),rgba(255,255,255,.012));border-radius:22px}
+    .intro{padding:44px}.eyebrow{color:var(--gold);font:500 12px "DM Mono",monospace;text-transform:uppercase;letter-spacing:.08em}
+    h1{max-width:760px;margin:18px 0;font-size:clamp(42px,7vw,78px);line-height:.94;letter-spacing:-.065em}
+    h1 span{color:var(--gold)}.lede{max-width:590px;color:#bac0c8;font-size:17px;line-height:1.7}
+    .actions{display:flex;gap:10px;margin-top:28px}.btn{border:0;border-radius:11px;padding:14px 18px;font-weight:800;text-decoration:none;cursor:pointer}
+    .primary{background:var(--mint);color:#07110d}.secondary{background:#171921;border:1px solid var(--line);color:#fff}
+    .stats{display:grid;grid-template-columns:1fr 1fr}.stat{padding:25px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .stat:nth-child(even){border-right:0}.stat:last-child,.stat:nth-last-child(2){border-bottom:0}
+    .stat strong{display:block;font-size:34px;letter-spacing:-.05em}.stat small{color:var(--muted);font:12px "DM Mono",monospace}
+    .market{margin:18px 0 60px}.market-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+    .market-head h2{margin:0;font-size:20px}.market-head a{color:var(--mint);font:12px "DM Mono",monospace;text-decoration:none}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.deal{padding:18px}.deal-top{display:flex;justify-content:space-between;color:var(--muted);font:11px "DM Mono",monospace}
+    .deal h3{min-height:44px;font-size:15px}.price-row{display:flex;align-items:end;justify-content:space-between}.price{font:500 24px "DM Mono",monospace}.drop{color:var(--mint);font:500 12px "DM Mono",monospace}
+    footer{border-top:1px solid var(--line);padding:26px 0 44px;color:var(--muted);font:11px "DM Mono",monospace}
+    @media(max-width:800px){.hero{grid-template-columns:1fr}.intro{padding:28px}.grid{grid-template-columns:1fr}.shell{padding:16px}header{height:64px}.actions{flex-direction:column}.btn{text-align:center}}
+  </style>
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="shell">
+    <header>
+      <div class="brand">TRASKZ<i>.AI</i></div>
+      <div class="live"><span class="dot"></span> Live intelligence</div>
+    </header>
+    <main class="hero">
+      <section class="panel intro">
+        <div class="eyebrow">AI fake-sale detector · luxury drop engine</div>
+        <h1>Buy the drop. <span>Not the hype.</span></h1>
+        <p class="lede">Live price intelligence across luxury, sneakers, electronics, beauty, and home—so you know when a markdown is real.</p>
+        <div class="actions">
+          <a class="btn primary" href="/luxury/">Explore luxury deals</a>
+          <a class="btn secondary" href="/invite/TRASKZ_VIP/">Invite a friend</a>
+        </div>
+      </section>
+      <aside class="panel stats" aria-label="Live market statistics">
+        <div class="stat"><strong>108</strong><small>TRACKED ITEMS</small></div>
+        <div class="stat"><strong>22</strong><small>VERIFIED STORES</small></div>
+        <div class="stat"><strong>$14.8K</strong><small>LIVE SAVINGS</small></div>
+        <div class="stat"><strong>19</strong><small>FAKE SALES CAUGHT</small></div>
+      </aside>
+    </main>
+    <section class="market">
+      <div class="market-head"><h2>Featured intelligence</h2><a href="/luxury/">VIEW ALL →</a></div>
+      <div class="grid">
+        <article class="panel deal"><div class="deal-top"><span>SSENSE</span><span>30-DAY LOW</span></div><h3>Balenciaga Track.2 Open Sneakers</h3><div class="price-row"><span class="price">$890</span><span class="drop">−23%</span></div></article>
+        <article class="panel deal"><div class="deal-top"><span>FARFETCH</span><span>VERIFIED</span></div><h3>Saint Laurent SL 462 Sunglasses</h3><div class="price-row"><span class="price">$310</span><span class="drop">−29%</span></div></article>
+        <article class="panel deal"><div class="deal-top"><span>APPLE</span><span>LIVE DROP</span></div><h3>Apple Watch Ultra 2 Titanium</h3><div class="price-row"><span class="price">$799</span><span class="drop">−11%</span></div></article>
+      </div>
+    </section>
+    <footer>TRASKZ.AI — AI PRICE INTELLIGENCE · traskz.ai</footer>
+  </div>
+</body>
+</html>
